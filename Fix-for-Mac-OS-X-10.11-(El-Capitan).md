@@ -4,6 +4,7 @@ To fix this, you have to turn off Rootless protection on your Mac. There's a few
 
 * [RootlessToggler](http://1i0ny.de/apps/rootlesstoggler/) is an app that can switch rootless on or off. _This seems to be broken after El Capitan Beta 5._
 * Start your Mac holding down Command-R until you see the Apple logo and you'll boot into Recovery. Then click Utilities in the menu bar, and Security Configuration. Then disable 'Enforce system integrity protection'.
+* Boot into recovery by pressing the power button and holding down Command-R until you see the Apple logo and you'll boot into Recovery. Open a Terminal from inside the Utilities menu, run the command `csrutil disable` and press enter, and reboot your Mac.
 
 I will work on making Nexus Tools work better on OS X El Capitan once I have access to a Mac running it, but for now this works fairly well.
 
